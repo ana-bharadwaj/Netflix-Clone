@@ -1,0 +1,46 @@
+.search-page {
+  background-color: #141414;
+  min-height: 100vh;
+  color: white;
+}
+
+.search-results {
+  padding: 100px 4%;
+}
+
+.search-results h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #e5e5e5;
+}
+
+.search-results p {
+  color: #aaa;
+}
+
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 16px;
+}
+
+.result-card {
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.result-card:hover {
+  transform: scale(1.05);
+}
+
+.result-card img {
+  width: 100%;
+  border-radius: 4px;
+}
+
+.result-card p {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #ccc;
+  text-align: center;
+}

@@ -1,0 +1,89 @@
+.mylist-page {
+  background-color: #141414;
+  min-height: 100vh;
+  color: white;
+}
+
+.mylist-content {
+  padding: 100px 4%;
+}
+
+.mylist-content h1 {
+  font-size: 28px;
+  margin-bottom: 24px;
+  color: white;
+}
+
+.mylist-status {
+  color: #aaa;
+  font-size: 16px;
+}
+
+.mylist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.mylist-card {
+  border-radius: 4px;
+  overflow: hidden;
+  background: #1f1f1f;
+  transition: transform 0.2s;
+}
+
+.mylist-card:hover {
+  transform: scale(1.03);
+}
+
+.mylist-card img {
+  width: 100%;
+  display: block;
+  cursor: pointer;
+}
+
+.mylist-card-info {
+  padding: 10px;
+}
+
+.mylist-card-info p {
+  font-size: 13px;
+  margin-bottom: 8px;
+  color: #e5e5e5;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mylist-card-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.mylist-play {
+  flex: 1;
+  padding: 6px;
+  background: white;
+  color: black;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.mylist-remove {
+  flex: 1;
+  padding: 6px;
+  background: transparent;
+  color: #aaa;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.mylist-remove:hover {
+  color: white;
+  border-color: white;
+}
